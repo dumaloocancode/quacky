@@ -1,0 +1,56 @@
+# Build directories
+build/
+build-*/
+out/
+dist/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+*.dir/
+
+# Compiled binaries, objects, and libraries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.d
+*.slo
+*.lo
+*.la
+*.ilk
+*.pdb
+*.exp
+*.lib
+
+# Third-party vendored dependencies (keep ignored unless you intentionally commit them)
+vendor/cxxopts/
+vendor/taskflow/
+
+# Python / scripting artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Editor / IDE & OS noise
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*~
+
+# Archives / local dumps
+*.zip
+*.rar
+*.7z
+*.tar.gz
